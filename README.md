@@ -25,7 +25,7 @@ named in the system's language: "Flashcards from File", "Fiszki z pliku",
 
 ## Install
 
-1. Download [Flashcards-from-File.zip](https://github.com/EnderNoch/Flashcards-from-File/raw/main/Flashcards-from-File.zip)
+1. Download [Flashcards-from-File.zip](https://github.com/EnderNoch/Flashcards-from-File/releases/latest/download/Flashcards-from-File.zip)
    and unzip it (double-click).
 2. Drag `Flashcards from File.app` into Applications. Finder and the Dock show
    it under its name in your system's language.
@@ -207,7 +207,7 @@ nazywa się w języku systemu: „Fiszki z pliku”, „Flashcards from File”,
 
 ### Instalacja
 
-1. Pobierz [Flashcards-from-File.zip](https://github.com/EnderNoch/Flashcards-from-File/raw/main/Flashcards-from-File.zip)
+1. Pobierz [Flashcards-from-File.zip](https://github.com/EnderNoch/Flashcards-from-File/releases/latest/download/Flashcards-from-File.zip)
    i rozpakuj go (dwuklik).
 2. Przeciągnij `Flashcards from File.app` do folderu Aplikacje. W Finderze
    i Docku pokaże się jako „Fiszki z pliku” (w języku systemu).
