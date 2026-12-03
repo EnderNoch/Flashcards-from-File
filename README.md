@@ -1,6 +1,6 @@
 # Flashcards from File
 
-*[Po polsku niżej.](#po-polsku)*
+*[Po polsku niżej.](#user-content-po-polsku)*
 
 Flashcards for macOS from plain files: point it at a folder of CSV, TXT or
 TSV files with two columns — question and answer — and every deck is in the
