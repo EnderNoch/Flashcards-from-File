@@ -177,7 +177,7 @@ SwiftMath in `Vendor/SwiftMath` is under its own MIT license, its fonts under
 the SIL Open Font License and the GUST Font License.
 
 Made by [EnderNoch](https://github.com/EnderNoch) (Atypical Maker) · part of
-[Atypical Maker Mac Apps](https://github.com/EnderNoch/Atypical-Maker-Mac-Apps).
+[Mac Apps](https://github.com/EnderNoch/Mac-Apps).
 
 ---
 
