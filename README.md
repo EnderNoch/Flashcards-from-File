@@ -183,6 +183,8 @@ Made by [EnderNoch](https://github.com/EnderNoch) (Atypical Maker) · part of
 
 ## Po polsku
 
+*[In English above.](#user-content-flashcards-from-file)*
+
 Fiszki na macOS ze zwykłych plików: wskazujesz folder z plikami CSV, TXT albo
 TSV z dwiema kolumnami — pytanie i odpowiedź — i wszystkie talie od razu są
 w pasku bocznym, także nowe; albo otwierasz pliki pojedynczo. Potem
